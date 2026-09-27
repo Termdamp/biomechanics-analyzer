@@ -12,13 +12,6 @@
 ```
 
 ### Find your first open source contribution — without the overwhelm.
-
-<p align="center">
-  <a href="https://first-issue-one.vercel.app">
-    <img src="https://img.shields.io/badge/🌐 Live Demo-first--issue--one.vercel.app-3b82f6?style=for-the-badge" />
-  </a>
-</p>
-
 <p align="center">
   <img src="https://img.shields.io/badge/React-18-61dafb?style=flat-square&logo=react" />
   <img src="https://img.shields.io/badge/Node.js-Express-4ade80?style=flat-square&logo=node.js" />
