@@ -416,6 +416,5 @@ MIT © 2026 [Termdamp](https://github.com/Termdamp)
 
 Built for developers who want to start contributing but don't know where to begin.
 
-**[firstissue.vercel.app](https://first-issue-one.vercel.app)**
 
 </div>
